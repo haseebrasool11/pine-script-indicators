@@ -25,6 +25,11 @@ Small and clean indicator. Fast/slow EMA cross with RSI confirmation, and JSON a
 
 ![EMA RSI preview](03-ema-rsi-alerts/images/01-ema-cross-signals.png)
 
+### 4. Haseeb Gold Pro X — [`04-gold-pro-x`](04-gold-pro-x)
+My heaviest indicator so far. Swing + internal structure (BOS / CHoCH), order blocks, FVG, supply/demand zones, liquidity sweeps, equal highs/lows, PDH/PDL/PWH/PWL, session VWAP, London + New York kill zones, NY opening range, EMA filter, RSI divergence, MTF dashboard (D1/H4/H1/M15), signal score out of 100, and BUY/SELL labels with entry, SL, TP1, TP2 and risk:reward. Alerts with JSON webhook option. Dark / Light / Gold themes.
+
+![Gold Pro X preview](04-gold-pro-x/images/03-entry-sl-tp-dashboard.png)
+
 ## What I can make for you
 
 - Custom Pine Script v6 indicator from your rules
