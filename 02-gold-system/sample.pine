@@ -1,0 +1,21 @@
+//@version=6
+// Haseeb Gold System - SAMPLE ONLY (settings + session part)
+// Full version is available through my Fiverr / Upwork order.
+indicator("Haseeb Gold System", overlay=true, max_labels_count=500,
+     max_lines_count=500, max_boxes_count=500)
+
+grp = "Layers (on/off)"
+showStruct  = input.bool(true,  "Fractal structure (HH/HL/LH/LL)", group=grp)
+showZones   = input.bool(true,  "Supply / Demand zones", group=grp)
+showPD      = input.bool(true,  "Prev Day High/Low (liquidity)", group=grp)
+showVWAP    = input.bool(true,  "Session VWAP", group=grp)
+showSess    = input.bool(true,  "Kill zones (London/NY)", group=grp)
+showORB     = input.bool(true,  "42B NY Opening Range", group=grp)
+showDash    = input.bool(true,  "Bias dashboard", group=grp)
+
+// Kill zones in Pakistan time
+inLondon = not na(time(timeframe.period, "1300-1700", "Asia/Karachi"))
+inNY     = not na(time(timeframe.period, "1930-2330", "Asia/Karachi"))
+
+// ... fractal structure, zones, VWAP, opening range and dashboard
+// logic is in the full version. This file is only a sample.
