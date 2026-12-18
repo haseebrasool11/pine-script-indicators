@@ -1,0 +1,21 @@
+//@version=6
+// SMC Pro Plus - SAMPLE ONLY (settings part)
+// Full version is available through my Fiverr / Upwork order.
+indicator("SMC Pro Plus — Haseeb Gold (Clean)", shorttitle="SMC Pro+",
+     overlay=true, max_lines_count=500, max_labels_count=500, max_boxes_count=500)
+
+grpS = "Market Structure"
+swingLen   = input.int(5,     "Swing / Pivot Length", minval=2, group=grpS)
+showBOS    = input.bool(true, "Show BOS / CHoCH", group=grpS)
+showSweep  = input.bool(true, "Show Liquidity Sweeps (Manipulation)", group=grpS)
+showOB     = input.bool(true, "Show Order Blocks", group=grpS)
+maxZones   = input.int(6,     "Max Zones Kept on Chart (clean chart)", minval=2, group=grpS)
+
+grpSig = "Trade Signals"
+showSig = input.bool(true, "Show BUY / SELL Signals", group=grpSig)
+rrMult  = input.float(2.0, "TP Risk : Reward", minval=0.5, step=0.5, group=grpSig)
+useBiasFilter    = input.bool(true, "HTF Bias Filter (H1 trend lazmi)", group=grpSig)
+useSessionFilter = input.bool(true, "Kill-Zone Filter (London+NY, PKT)", group=grpSig)
+
+// ... structure, order block, FVG, dashboard and signal logic
+// is in the full version. This file is only a sample.
