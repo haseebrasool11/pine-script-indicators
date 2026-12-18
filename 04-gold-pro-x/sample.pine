@@ -1,0 +1,25 @@
+//@version=6
+// Haseeb Gold Pro X - SAMPLE ONLY (settings part)
+// Full version Fiverr / Upwork order se milega.
+indicator("Haseeb Gold Pro X", shorttitle="Gold Pro X", overlay=true,
+     max_lines_count=500, max_labels_count=500, max_boxes_count=500)
+
+grpStruct = "Market Structure"
+swingLen     = input.int(5, "Swing Length", minval=2, group=grpStruct)
+showInternal = input.bool(true, "Show Internal Structure", group=grpStruct)
+structMode   = input.string("BOS + CHoCH", "Signal Structure Mode",
+     options=["BOS + CHoCH", "CHoCH Only"], group=grpStruct)
+
+grpZones = "Zones (OB / FVG / Supply-Demand)"
+showOB   = input.bool(true, "Show Order Blocks", group=grpZones)
+showFVG  = input.bool(true, "Show Fair Value Gaps (FVG)", group=grpZones)
+maxZones = input.int(6, "Max Zones Kept on Chart", minval=2, group=grpZones)
+
+grpSig = "Signals + Risk"
+minScore  = input.int(55, "Minimum Signal Score (0-100)", minval=0, maxval=100, group=grpSig)
+slAtrMult = input.float(1.2, "SL Distance (x ATR)", minval=0.2, step=0.1, group=grpSig)
+tp1RR     = input.float(1.5, "TP1 Risk : Reward", minval=0.5, step=0.25, group=grpSig)
+tp2RR     = input.float(2.5, "TP2 Risk : Reward", minval=0.5, step=0.25, group=grpSig)
+
+// ... structure, zones, liquidity, VWAP, dashboard aur signal logic
+// full version mein hai. Ye file sirf sample hai.
