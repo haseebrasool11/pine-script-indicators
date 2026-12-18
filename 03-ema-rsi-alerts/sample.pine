@@ -1,0 +1,15 @@
+//@version=6
+// EMA Trend + RSI Alerts - SAMPLE ONLY (settings part)
+// Full version is available through my Fiverr / Upwork order.
+indicator("EMA Trend + RSI Alerts", overlay=true)
+
+emaFastLen = input.int(20, "Fast EMA", minval=1)
+emaSlowLen = input.int(50, "Slow EMA", minval=1)
+rsiLen     = input.int(14, "RSI Length", minval=1)
+
+emaFast = ta.ema(close, emaFastLen)
+emaSlow = ta.ema(close, emaSlowLen)
+rsi     = ta.rsi(close, rsiLen)
+
+// ... cross signals and JSON alert conditions are in the
+// full version. This file is only a sample.
