@@ -10,21 +10,29 @@ This is my heaviest indicator so far. I made it because on my own chart I was us
 
 ## Preview
 
-Market structure, swing + internal, BOS / CHoCH:
+Full indicator on chart — structure, zones, dashboard and entry together:
 
-![Structure BOS CHoCH](images/01-structure-bos-choch.png)
+![Haseeb Gold Pro X hero](images/01-hero-gold-pro-x.png)
+
+Market structure, swing + internal, BOS / CHoCH with HH / HL / LH / LL:
+
+![Structure BOS CHoCH](images/02-structure-bos-choch.png)
 
 Order blocks, FVG and supply/demand zones:
 
-![OB FVG zones](images/02-ob-fvg-zones.png)
+![OB FVG zones](images/03-ob-fvg-zones.png)
 
-BUY signal with entry, SL, TP1, TP2 and score, plus MTF dashboard:
+BUY signal with entry, SL, TP1, TP2, risk:reward and signal score:
 
-![Entry SL TP dashboard](images/03-entry-sl-tp-dashboard.png)
+![BUY entry SL TP](images/04-buy-entry-sl-tp.png)
 
-Kill zones, session VWAP and previous day levels:
+MTF dashboard, London / New York kill zones, session VWAP and NY opening range:
 
-![Kill zones VWAP](images/04-killzones-vwap-pd.png)
+![Dashboard kill zones VWAP](images/05-dashboard-killzones-vwap.png)
+
+Liquidity sweep, PDH / PDL and equal highs / lows:
+
+![Liquidity sweep PDH PDL](images/06-liquidity-sweep-pdh-pdl.png)
 
 ## Features
 
