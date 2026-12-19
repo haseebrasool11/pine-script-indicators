@@ -2,7 +2,7 @@
 
 This is my daily gold analysis system in one indicator. Before London and New York sessions I check bias, zones and previous day levels from this one chart. It is different from my SMC Pro Plus — that one is more for order blocks and FVG, this one is more for bias, sessions, VWAP and opening range. Some things are common in both, like structure and zones, because both are for my gold trading.
 
-**This folder has preview pictures and a small code sample only. Full version is available through my Fiverr / Upwork order (Haseeb Rasool).**
+**This folder has preview pictures and a small code sample only. Full version is available through my [Fiverr](https://www.fiverr.com/haseebbhatti116) / [Upwork](https://www.upwork.com/freelancers/~01681ad31812cede20) order.**
 
 > Preview pictures are demo previews on synthetic data to show how it looks on chart. Not live screenshots, not profit proof.
 
@@ -50,7 +50,7 @@ Small code sample of the settings and session part: [`sample.pine`](sample.pine)
 
 ## Get the full version
 
-Order through **Fiverr / Upwork — Haseeb Rasool**. Session times and rules can be customized for your country and symbol.
+Order on [Fiverr](https://www.fiverr.com/haseebbhatti116) or [Upwork](https://www.upwork.com/freelancers/~01681ad31812cede20). Session times and rules can be customized for your country and symbol.
 
 ## Disclaimer
 
