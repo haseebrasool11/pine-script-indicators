@@ -2,7 +2,7 @@
 
 Small and clean indicator I made for trend following practice and alert automation. Fast EMA crosses slow EMA, RSI confirms the direction, then signal comes. Alerts send JSON message, so it can connect with a Telegram bot or any webhook.
 
-**This folder has preview pictures and a small code sample only. Full version is available through my Fiverr / Upwork order (Haseeb Rasool).**
+**This folder has preview pictures and a small code sample only. Full version is available through my [Fiverr](https://www.fiverr.com/haseebbhatti116) / [Upwork](https://www.upwork.com/freelancers/~01681ad31812cede20) order.**
 
 > Preview pictures are demo previews on synthetic data to show how it looks on chart. Not live screenshots, not profit proof.
 
@@ -48,7 +48,7 @@ Small code sample of the settings part: [`sample.pine`](sample.pine)
 
 ## Get the full version
 
-Order through **Fiverr / Upwork — Haseeb Rasool**. I can add your own conditions, symbols list, or Telegram format.
+Order on [Fiverr](https://www.fiverr.com/haseebbhatti116) or [Upwork](https://www.upwork.com/freelancers/~01681ad31812cede20). I can add your own conditions, symbols list, or Telegram format.
 
 ## Disclaimer
 
