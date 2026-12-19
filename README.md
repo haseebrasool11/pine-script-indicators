@@ -2,7 +2,7 @@
 
 Hi, I am Haseeb Rasool. I am a BS Robotics and AI student at University of Lahore, and I trade gold (XAUUSD) and build Pine Script indicators side by side with my studies.
 
-This repo is my portfolio. It shows what my indicators do, with preview pictures and a small code sample of each one. **Full code is not public** because I sell custom Pine Script work on Fiverr and Upwork. If you want the full version of any indicator, or a custom indicator/strategy/alert setup for your own rules, please order through Fiverr or Upwork — search **Haseeb Rasool** there, or message me first and tell me what you need.
+This repo is my portfolio. It shows what my indicators do, with preview pictures and a small code sample of each one. **Full code is not public** because I sell custom Pine Script work on Fiverr and Upwork. If you want the full version of any indicator, or a custom indicator/strategy/alert setup for your own rules, please order on [Fiverr](https://www.fiverr.com/haseebbhatti116) or [Upwork](https://www.upwork.com/freelancers/~01681ad31812cede20), or message me first and tell me what you need.
 
 All indicators are Pine Script **version 6** for TradingView.
 
@@ -38,7 +38,7 @@ My heaviest indicator so far. Swing + internal structure (BOS / CHoCH), order bl
 - Dashboard, zones, sessions, multi-timeframe filters
 - Fixing or improving your existing Pine Script
 
-Order through **Fiverr / Upwork — Haseeb Rasool**. Tell me your rules clearly and I will tell you honestly if it is possible in Pine Script or not.
+Order on [Fiverr](https://www.fiverr.com/haseebbhatti116) or [Upwork](https://www.upwork.com/freelancers/~01681ad31812cede20). Tell me your rules clearly and I will tell you honestly if it is possible in Pine Script or not.
 
 ## Disclaimer
 
