@@ -4,7 +4,7 @@ Hi, I am Haseeb Rasool. I am a BS Robotics and AI student at University of Lahor
 
 This is my heaviest indicator so far. I made it because on my own chart I was using structure, zones, VWAP, sessions and a dashboard all separately, and the chart was getting messy. So I put everything in one clean indicator. It is made for gold, but it works on any symbol and timeframe. I mostly use it on M15 and H1.
 
-**This folder has preview pictures and a small code sample only. Full code is not public. Full version is available through my Fiverr / Upwork order (search Haseeb Rasool), and I can also customize it for your rules.**
+**This folder has preview pictures and a small code sample only. Full code is not public. Full version is available through my [Fiverr](https://www.fiverr.com/haseebbhatti116) / [Upwork](https://www.upwork.com/freelancers/~01681ad31812cede20) order, and I can also customize it for your rules.**
 
 > Preview pictures are demo previews on synthetic data to show how it looks on chart. Not live screenshots, not profit proof.
 
@@ -75,7 +75,7 @@ Small code sample of the settings part: [`sample.pine`](sample.pine)
 
 ## Get the full version
 
-Order through **Fiverr / Upwork — Haseeb Rasool**. Tell me your symbol, timeframe and rules, and I can adjust the settings or add your own conditions. I will tell you honestly if something is not possible in Pine Script.
+Order on [Fiverr](https://www.fiverr.com/haseebbhatti116) or [Upwork](https://www.upwork.com/freelancers/~01681ad31812cede20). Tell me your symbol, timeframe and rules, and I can adjust the settings or add your own conditions. I will tell you honestly if something is not possible in Pine Script.
 
 ## Disclaimer
 
